@@ -31,7 +31,7 @@ fun main() {
     val maxHeight = 7
 
     // Считаем учеников с ростом <= 7
-    val count = heights.count { it <= maxHeight }
+    val count = heights.count { height -> height <= maxHeight }
 
     // Выводим результат
     println("Учеников с ростом не больше $maxHeight: $count")
